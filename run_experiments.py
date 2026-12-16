@@ -70,7 +70,7 @@ print('best rho', best_rho)
 
 # ---------------- train learned optimizers
 def eval_loss(net, X, w, chunk=400):
-    """Loss (13) on a whole set X (no gradient), and geometric-mean relative error at s = S."""
+    """Loss (14) on a whole set X (no gradient), and geometric-mean relative error at s = S."""
     S = net.S; num = np.zeros(S); rel = []
     for k in range(0, len(X), chunk):
         x = X[k:k + chunk]; traj, _ = net.forward(x); vs = mas.v_star(x)
