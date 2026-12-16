@@ -81,7 +81,7 @@ def fig_learning(metric='rel'):
                 ax.plot(d[xk], d[f'{metric}_test'], '--', color=CS[S], lw=1.4, label=f'$S={S}$, test')
             ax.set_xlabel(xl); ax.grid(True, color='#e4e3df', lw=0.5)
             if metric == 'rel': ax.set_yscale('log')
-            if c == 0: ax.set_ylabel('relative error at $s=S$' if metric == 'rel' else 'loss (13)')
+            if c == 0: ax.set_ylabel('relative error at $s=S$' if metric == 'rel' else 'loss (14)')
             ax.set_title(f'({"abcd"[2 * r + c]}) {name}, vs. {"iteration" if c == 0 else "time"}', fontsize=9)
     h, l = axes[0, 0].get_legend_handles_labels()
     fig.legend(h, l, loc='lower center', ncol=6, fontsize=6.5, frameon=False, handlelength=2.2, columnspacing=1.0)
