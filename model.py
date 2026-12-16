@@ -16,7 +16,7 @@ import networkx as nx
 def double_integrator(alpha):
     I2 = np.eye(2)
     A = np.block([[I2, alpha * I2], [np.zeros((2, 2)), I2]])
-    B = np.vstack([alpha ** 2 / 2 * I2, I2])
+    B = np.vstack([alpha ** 2 / 2 * I2, alpha * I2])
     return A, B
 
 
